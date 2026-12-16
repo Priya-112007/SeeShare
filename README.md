@@ -7,7 +7,7 @@ It helps them take photos and videos, hear what is in them, edit them by voice, 
 
 ---
 
-## Our Motto
+## My Motto
 
 **Blind people can be creators too.**
 
